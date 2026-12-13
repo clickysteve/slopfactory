@@ -74,7 +74,7 @@ describe('the catalogue data', () => {
 
   it('files every title in the right department, in order', () => {
     const names = (id: Parameters<typeof projectsInCategory>[1]) => projectsInCategory(projects, id).map((p) => p.name);
-    expect(names('reimagined')).toEqual(['emmm', 'Feelers', 'FrakMC', 'ANVIL', 'DOWNBEAT', 'SQUARED', 'PICTURESCUE']);
+    expect(names('reimagined')).toEqual(['emmm', 'Feelers', 'FrakMC', 'ANVIL', 'DOWNBEAT', 'SQUARED', 'PICTURESCUE', 'Sal-Mar Superstar']);
     expect(names('audio')).toEqual([
       'The Breakery',
       'CLATTER',
@@ -93,9 +93,9 @@ describe('the catalogue data', () => {
     expect(names('misc')).toEqual(['Cartridge Index', 'Oh Mother']);
   });
 
-  it('counts 23 titles in 5 departments, with featured projects counted once', () => {
-    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 23, departments: 5 });
-    expect(new Set(projects.map((p) => p.name)).size).toBe(23);
+  it('counts 24 titles in 5 departments, with featured projects counted once', () => {
+    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 24, departments: 5 });
+    expect(new Set(projects.map((p) => p.name)).size).toBe(24);
     expect(featuredProjects(projects, categories).map((p) => p.name)).toEqual(['emmm', 'CLATTER Pocket', 'The Good Bits', 'BENDR', 'DMG Darkroom']);
   });
 
@@ -109,7 +109,7 @@ describe('the catalogue data', () => {
   });
 
   it('marks the Reimagined Instruments with their expected status', () => {
-    const experimental = ['feelers', 'frakmc', 'anvil', 'squared', 'picturescue'];
+    const experimental = ['feelers', 'frakmc', 'anvil', 'squared', 'picturescue', 'sal-mar-superstar'];
     for (const p of projectsInCategory(projects, 'reimagined')) {
       expect(p.status, p.id).toBe(experimental.includes(p.id) ? 'experimental' : 'live');
     }

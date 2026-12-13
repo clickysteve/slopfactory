@@ -234,6 +234,39 @@ export const projects: Project[] = [
     },
     order: 7,
   },
+  {
+    id: 'sal-mar-superstar',
+    name: 'Sal-Mar Superstar',
+    category: 'reimagined',
+    status: 'experimental',
+    platform: 'Browser · Web MIDI',
+    summary:
+      'A playable reconstruction of the Sal-Mar Construction: four orchestras of analogue voices driven by sequences that rewrite other sequences. It plays itself; you steer it.',
+    description: [
+      'Sal-Mar Superstar reconstructs the Sal-Mar Construction, built at the University of Illinois between 1969 and 1972 by the composer Salvatore Martirano with Sergio Franco, Richard Borovec and James Divilbiss. It was not a synthesizer with a keyboard but a composing machine: four orchestras of digitally programmed analogue voices, driven by shift-register sequences that rewrite other sequences, sounding through 24 loudspeakers. Martirano did not play it note by note; he steered a machine that was already playing, from a panel of lit touch switches that both he and the machine’s own logic could set.',
+      'Power it on and it starts at once. Flip lamps, hand fields to the machine or take them back, and use the keyboard or MIDI to transpose an orchestra and restart its phrases, across four levels from the whole machine down to each voice’s signal chain. The hardware is reconstructed from Sergio Franco’s 1974 thesis, and every control is labelled as documented, modelled, reconstructed or invented. Inventions that never existed on the original are kept apart as experimental extensions.',
+    ],
+    features: [
+      'Supervisor, Orchestra, Sequence and Sound levels, from the clock hierarchy to each voice',
+      'Six pieces and ten demonstration patches, which the machine keeps varying on its own',
+      'Quad studio or 24-loudspeaker output, with a spring reverb',
+      'MIDI input, patch files, undo for your edits (never the machine’s) and WAV export',
+    ],
+    inspiration:
+      'The Sal-Mar Construction, by Salvatore Martirano with Sergio Franco, Richard Borovec and James Divilbiss (University of Illinois, 1969–72).',
+    tags: ['generative', 'synthesis', 'reconstruction'],
+    links: {
+      launch: 'https://sal-mar-superstar.allmyfriendsaresynths.com/',
+      source: 'https://github.com/clickysteve/sal-mar-superstar',
+    },
+    screenshot: {
+      file: 'sal-mar-superstar',
+      alt: 'Sal-Mar Superstar playing the Construction patch at the Supervisor level: the clock hierarchy of orchestras A to D with their slaving arcs, the ring of 24 loudspeakers, and the supervisor and orchestra controls.',
+      position: 'left top',
+      source: 'Captured from the live app on 13 Dec 2026 (Construction patch playing, Supervisor level), served through localhost so the audio engine could start.',
+    },
+    order: 8,
+  },
 
   // ── Audio & Music Tools ─────────────────────────────────────────────────────────────────────
   {
