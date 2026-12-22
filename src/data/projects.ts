@@ -597,6 +597,40 @@ export const projects: Project[] = [
     order: 11,
   },
 
+  {
+    id: 'echolalia',
+    name: 'ECHOLALIA',
+    category: 'audio',
+    status: 'live',
+    platform: 'Browser',
+    summary:
+      'A melodic syllable repeater. Pick the end of a word and it sings on, every repetition with its own pitch, time, level and place.',
+    description: [
+      'ECHOLALIA turns “today” into “today-ay-ay-ay”, each “ay” a step lower, or higher, or on whatever note you draw. It is not a delay: every repetition has its own pitch, time, level and stereo position, and each one is made from the original recording, never from the repetition before it, so the tenth is as clean as the first.',
+      'Load, record or drop in a recording and it suggests held syllables to repeat. It works on voices, drum hits and anything else you put in: it can pick out kicks, snares and hats, find the tempo and follow the key of the song. Export the result as WAV: everything, or just the repetitions. Your recording is never changed, and nothing leaves your browser.',
+    ],
+    features: [
+      'Suggested syllable endings and drum hits, or drag your own selection',
+      'Draw melody and volume, with scales, chords and harmony',
+      'TAPE (pitch and speed together) or STRETCH (pitch alone)',
+      'Note lengths or milliseconds, rhythms, swing, rush, stereo spread and reverse',
+      'Presets, including drum ones, plus your own',
+      'WAV export of the mix or the repetitions alone, and colour palettes',
+    ],
+    tags: ['vocals', 'audio', 'effect'],
+    links: {
+      launch: 'https://echolalia.allmyfriendsaresynths.com/',
+      source: 'https://github.com/clickysteve/echolalia',
+    },
+    screenshot: {
+      file: 'echolalia',
+      alt: 'ECHOLALIA in bright colours: a waveform with the end of a word selected, seven repetitions stepping down in pitch below it, a list of presets, and the pitch, time, shape and playback controls.',
+      position: 'top',
+      source: 'Captured from a local build of the echolalia repository (main at 3a07715).',
+    },
+    order: 12,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',

@@ -87,15 +87,16 @@ describe('the catalogue data', () => {
       'Mega-Tools',
       'OpenNura for Mac',
       'AMFAS Music Library',
+      'ECHOLALIA',
     ]);
     expect(names('video')).toEqual(['BENDR', 'LC-1X+ MIDI2DMX']);
     expect(names('photo')).toEqual(['DMG Darkroom']);
     expect(names('misc')).toEqual(['Cartridge Index', 'Oh Mother']);
   });
 
-  it('counts 24 titles in 5 departments, with featured projects counted once', () => {
-    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 24, departments: 5 });
-    expect(new Set(projects.map((p) => p.name)).size).toBe(24);
+  it('counts 25 titles in 5 departments, with featured projects counted once', () => {
+    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 25, departments: 5 });
+    expect(new Set(projects.map((p) => p.name)).size).toBe(25);
     expect(featuredProjects(projects, categories).map((p) => p.name)).toEqual(['emmm', 'CLATTER Pocket', 'The Good Bits', 'BENDR', 'DMG Darkroom']);
   });
 
