@@ -9,14 +9,26 @@ import { site } from './src/data/site.ts';
 import { esc } from './src/render/html.ts';
 import { faviconDataUri } from './src/render/logo.ts';
 import { renderBody } from './src/render/page.ts';
+import { FEED_PATH, buildFeed } from './src/feed.ts';
 
 /**
  * Renders the catalogue into index.html at build time (and on every dev-server request), so
  * the shipped page is plain HTML. Editing src/data/*.ts restarts the dev server.
  */
 function catalogue(): Plugin {
+  const feed = () => `${JSON.stringify(buildFeed({ projects, categories, site }), null, 2)}\n`;
   return {
     name: 'slopfactory-catalogue',
+    // Publishes the catalogue as JSON for other sites (see src/feed.ts).
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: FEED_PATH, source: feed() });
+    },
+    configureServer(server) {
+      server.middlewares.use(`/${FEED_PATH}`, (_req, res) => {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.end(feed());
+      });
+    },
     transformIndexHtml: {
       order: 'pre',
       handler(html) {
