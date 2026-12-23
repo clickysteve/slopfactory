@@ -664,6 +664,43 @@ export const projects: Project[] = [
     order: 12,
   },
 
+  {
+    id: 'garden-hose',
+    name: 'Garden Hose',
+    category: 'audio',
+    status: 'beta',
+    platform: 'AU / VST3 / CLAP plugin (macOS)',
+    summary:
+      'A delay, doubler and resonator made of hose. Tape a speaker to one end and a microphone to the other, then fill it with bees.',
+    description: [
+      'Sound goes in. Sound comes out later. Garden Hose models two lengths of hose, each with a speaker taped to one end and a microphone to the other. Choose from nine kinds, from aquarium tube to copper pipe to drainpipe, cut them anywhere from a foot to a mile, and fill them with air, helium, honey or bees. The filling changes the speed of sound, so it changes the delay as well as the tone.',
+      'Most of it happens in the garden rather than on the knobs: drag a hose to lengthen it, click it to poke a hole, pinch it with a clothes peg or stand on it. Cut the hoses to your tempo for echoes, or to a note so that they ring in key. When it rains, the drops play the hoses.',
+    ],
+    features: [
+      'Nine kinds of hose, 14 speakers, 14 microphones and 12 fillings',
+      'Two hoses: side by side, end to end, middle and sides, or near and far',
+      'Cut to note lengths, or to any note from C1 to B5',
+      'Holes, kinks, socks and a boot that stomps in time',
+      'A garden with echoes and four kinds of weather',
+      '37 presets, your own presets, and a four-leaf clover for random ones',
+    ],
+    inspiration: 'The Cooper Time Cube (1971), by way of Sylvia Massy’s hardware-store version.',
+    tags: ['plugin', 'delay', 'effects'],
+    links: {
+      download: 'https://github.com/clickysteve/garden-hose/releases/tag/v0.5-beta',
+      docs: 'https://github.com/clickysteve/garden-hose/blob/main/docs/Garden-Hose-Manual.pdf',
+      source: 'https://github.com/clickysteve/garden-hose',
+    },
+    linkLabels: { docs: 'Manual' },
+    screenshot: {
+      file: 'garden-hose',
+      alt: 'Garden Hose’s plugin window: a copper pipe and a PVC pipe on a lawn in the rain, each with a small amp at one end and a microphone at the other, above a rack of nine hoses and rows of red tap-shaped knobs.',
+      position: 'top',
+      source: 'docs/images/window-rain.png in the Garden Hose repository.',
+    },
+    order: 13,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',
