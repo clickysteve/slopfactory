@@ -267,6 +267,39 @@ export const projects: Project[] = [
     },
     order: 8,
   },
+  {
+    id: 'triadex-tra',
+    name: 'TRIADEX-TRA',
+    category: 'reimagined',
+    status: 'experimental',
+    platform: 'Browser · Web MIDI',
+    summary:
+      'The Triadex Muse, rebuilt and expanded: set a few slides and a shift register composes the tune. Four Muses can listen to each other.',
+    description: [
+      'TRIADEX-TRA is a playable reconstruction, and a continuation, of the Triadex Muse, the early 1970s machine by Edward Fredkin and Marvin Minsky that composed its own tunes. There is no keyboard and no sequence to enter: four INTERVAL slides choose which bits become the note, four THEME slides choose which bits feed the shift register, and the melody follows from that.',
+      'Everything on the original panel is printed in blue, and Classic Mode leaves only that. The logic follows Triadex’s own manuals and reproduces the sequences printed in them; the exact tuning is a reconstruction. Everything in red is new: more Muses, counters, scales, tunings and voices, slides that drift, and a sheet of glass that shows the tune before it plays.',
+    ],
+    features: [
+      'Extended by default, with a Classic Mode: one Muse, eight slides, forty rows, one square wave',
+      'Four Muses with their own rates and voices, which can read each other’s registers',
+      'A booklet of the manual’s own recipes, plus new pieces; the same settings always play the same tune',
+      'MIDI notes and clock, a Launchpad layout, shareable links, and WAV, stem and MIDI file export',
+    ],
+    inspiration: 'The Triadex Muse, by Edward Fredkin and Marvin Minsky (Triadex, early 1970s).',
+    tags: ['generative', 'synthesis', 'reconstruction', 'MIDI'],
+    links: {
+      launch: 'https://clickysteve.github.io/triadex-tra/',
+      source: 'https://github.com/clickysteve/triadex-tra',
+      docs: 'https://github.com/clickysteve/triadex-tra/blob/main/docs/THE-ORIGINAL-MUSE.md',
+    },
+    screenshot: {
+      file: 'triadex-tra',
+      alt: 'TRIADEX-TRA playing Three Cabinets: a walnut and aluminium panel with a speaker grille, black slides crossing striped rows and columns of lit lamps, beside a second cabinet with a coloured light-show display and voice controls.',
+      position: 'left top',
+      source: 'Captured from the live app on 23 Dec 2026 (Three Cabinets playing).',
+    },
+    order: 9,
+  },
 
   // ── Audio & Music Tools ─────────────────────────────────────────────────────────────────────
   {

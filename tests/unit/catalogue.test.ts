@@ -74,7 +74,7 @@ describe('the catalogue data', () => {
 
   it('files every title in the right department, in order', () => {
     const names = (id: Parameters<typeof projectsInCategory>[1]) => projectsInCategory(projects, id).map((p) => p.name);
-    expect(names('reimagined')).toEqual(['emmm', 'Feelers', 'FrakMC', 'ANVIL', 'DOWNBEAT', 'SQUARED', 'PICTURESCUE', 'Sal-Mar Superstar']);
+    expect(names('reimagined')).toEqual(['emmm', 'Feelers', 'FrakMC', 'ANVIL', 'DOWNBEAT', 'SQUARED', 'PICTURESCUE', 'Sal-Mar Superstar', 'TRIADEX-TRA']);
     expect(names('audio')).toEqual([
       'The Breakery',
       'CLATTER',
@@ -94,9 +94,9 @@ describe('the catalogue data', () => {
     expect(names('misc')).toEqual(['Cartridge Index', 'Oh Mother']);
   });
 
-  it('counts 25 titles in 5 departments, with featured projects counted once', () => {
-    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 25, departments: 5 });
-    expect(new Set(projects.map((p) => p.name)).size).toBe(25);
+  it('counts 26 titles in 5 departments, with featured projects counted once', () => {
+    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 26, departments: 5 });
+    expect(new Set(projects.map((p) => p.name)).size).toBe(26);
     expect(featuredProjects(projects, categories).map((p) => p.name)).toEqual(['emmm', 'CLATTER Pocket', 'The Good Bits', 'BENDR', 'DMG Darkroom']);
   });
 
@@ -106,11 +106,15 @@ describe('the catalogue data', () => {
   });
 
   it('links every Reimagined Instrument to its live app', () => {
-    for (const p of projectsInCategory(projects, 'reimagined')) expect(p.links.launch).toMatch(/allmyfriendsaresynths\.com\/$/);
+    // TRIADEX-TRA has no custom domain yet, so it launches from GitHub Pages.
+    for (const p of projectsInCategory(projects, 'reimagined')) {
+      if (p.id === 'triadex-tra') expect(p.links.launch).toBe('https://clickysteve.github.io/triadex-tra/');
+      else expect(p.links.launch).toMatch(/allmyfriendsaresynths\.com\/$/);
+    }
   });
 
   it('marks the Reimagined Instruments with their expected status', () => {
-    const experimental = ['feelers', 'frakmc', 'anvil', 'squared', 'picturescue', 'sal-mar-superstar'];
+    const experimental = ['feelers', 'frakmc', 'anvil', 'squared', 'picturescue', 'sal-mar-superstar', 'triadex-tra'];
     for (const p of projectsInCategory(projects, 'reimagined')) {
       expect(p.status, p.id).toBe(experimental.includes(p.id) ? 'experimental' : 'live');
     }
