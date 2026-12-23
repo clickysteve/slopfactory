@@ -701,6 +701,44 @@ export const projects: Project[] = [
     order: 13,
   },
 
+  {
+    id: 'again-and-again',
+    name: 'Again and Again',
+    category: 'audio',
+    status: 'live',
+    platform: 'AU / VST3 / CLAP plugin (macOS) · browser version',
+    summary:
+      'Records a sound, plays it into a room and records that, up to 32 times, until the words are gone and only the room is left.',
+    description: [
+      'A person sits in a room and says a sentence into a tape recorder, then plays it back into the room and records that. Again and Again does the same to whatever you give it. Every take is a new recording of the one before, and all of them stay on a shelf, so you can jump back to take 3 or drag take 20 into your song.',
+      'The rooms run from a fridge to a cathedral. Drag the walls, the speaker and the microphone, add sofas, or tune the walls to a chord so that the drone you end up in is in key. A second room is next door, and you can move house halfway through. The browser version makes its takes with the same sums as the plugin, from a file, a built-in sound or your own voice.',
+    ],
+    features: [
+      'Ten places, with walls you can move, tune or slowly close in',
+      'Two rooms with a door between them, and five ways to use it',
+      '8 speakers, 7 microphones and 8 tape machines, which count once per take',
+      'A live mode that puts what you play through every take at once',
+      'Passages cut to your tempo, so that loops stay loops',
+      '22 presets, your own presets, one person and one cat',
+    ],
+    inspiration: 'I Am Sitting in a Room, by Alvin Lucier (1969).',
+    tags: ['plugin', 'effects', 'tape', 'drone'],
+    links: {
+      launch: 'https://again-and-again.allmyfriendsaresynths.com/',
+      download: 'https://github.com/clickysteve/again-and-again/releases/latest',
+      docs: 'https://github.com/clickysteve/again-and-again/blob/main/docs/Again-and-Again-Manual.pdf',
+      source: 'https://github.com/clickysteve/again-and-again',
+    },
+    linkLabels: { docs: 'Manual' },
+    screenshot: {
+      file: 'again-and-again',
+      alt: 'Again and Again’s plugin window: someone in headphones sits in a water tank under the moon, beside an empty second room, above a strip of tape whose words have dissolved, a shelf of numbered takes and rows of reel-shaped knobs.',
+      position: 'top',
+      source: 'docs/images/window-tank.png in the Again and Again repository.',
+    },
+    order: 14,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',
