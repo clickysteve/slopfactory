@@ -688,7 +688,7 @@ export const projects: Project[] = [
     tags: ['plugin', 'delay', 'effects'],
     links: {
       download: 'https://github.com/clickysteve/garden-hose/releases/tag/v0.5-beta',
-      docs: 'https://github.com/clickysteve/garden-hose/blob/main/docs/Garden-Hose-Manual.pdf',
+      docs: 'https://garden-hose.allmyfriendsaresynths.com/',
       source: 'https://github.com/clickysteve/garden-hose',
     },
     linkLabels: { docs: 'Manual' },
