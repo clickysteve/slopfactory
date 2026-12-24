@@ -288,7 +288,7 @@ export const projects: Project[] = [
     inspiration: 'The Triadex Muse, by Edward Fredkin and Marvin Minsky (Triadex, early 1970s).',
     tags: ['generative', 'synthesis', 'reconstruction', 'MIDI'],
     links: {
-      launch: 'https://clickysteve.github.io/triadex-tra/',
+      launch: 'https://triadex-tra.allmyfriendsaresynths.com/',
       source: 'https://github.com/clickysteve/triadex-tra',
       docs: 'https://github.com/clickysteve/triadex-tra/blob/main/docs/THE-ORIGINAL-MUSE.md',
     },

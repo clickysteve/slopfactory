@@ -108,11 +108,7 @@ describe('the catalogue data', () => {
   });
 
   it('links every Reimagined Instrument to its live app', () => {
-    // TRIADEX-TRA has no custom domain yet, so it launches from GitHub Pages.
-    for (const p of projectsInCategory(projects, 'reimagined')) {
-      if (p.id === 'triadex-tra') expect(p.links.launch).toBe('https://clickysteve.github.io/triadex-tra/');
-      else expect(p.links.launch).toMatch(/allmyfriendsaresynths\.com\/$/);
-    }
+    for (const p of projectsInCategory(projects, 'reimagined')) expect(p.links.launch).toMatch(/allmyfriendsaresynths\.com\/$/);
   });
 
   it('marks the Reimagined Instruments with their expected status', () => {
