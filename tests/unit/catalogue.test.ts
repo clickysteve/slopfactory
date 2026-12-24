@@ -90,15 +90,16 @@ describe('the catalogue data', () => {
       'ECHOLALIA',
       'Garden Hose',
       'Again and Again',
+      'Spin Cycle',
     ]);
     expect(names('video')).toEqual(['BENDR', 'LC-1X+ MIDI2DMX']);
     expect(names('photo')).toEqual(['DMG Darkroom']);
     expect(names('misc')).toEqual(['Cartridge Index', 'Oh Mother']);
   });
 
-  it('counts 28 titles in 5 departments, with featured projects counted once', () => {
-    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 28, departments: 5 });
-    expect(new Set(projects.map((p) => p.name)).size).toBe(28);
+  it('counts 29 titles in 5 departments, with featured projects counted once', () => {
+    expect(catalogueStats(projects, categories)).toMatchObject({ titles: 29, departments: 5 });
+    expect(new Set(projects.map((p) => p.name)).size).toBe(29);
     expect(featuredProjects(projects, categories).map((p) => p.name)).toEqual(['emmm', 'CLATTER Pocket', 'The Good Bits', 'BENDR', 'DMG Darkroom']);
   });
 

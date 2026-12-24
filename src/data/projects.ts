@@ -739,6 +739,44 @@ export const projects: Project[] = [
     order: 14,
   },
 
+  {
+    id: 'spin-cycle',
+    name: 'Spin Cycle',
+    category: 'audio',
+    status: 'live',
+    platform: 'AU / VST3 / CLAP plugin (macOS) · browser version',
+    summary:
+      'Chops up whatever you play, turns the pieces into clothes and puts them in the wash. They play when they land.',
+    description: [
+      'Sound goes in. Sound goes round. Sound comes out clean. Spin Cycle cuts your sound into pieces and throws them in a drum with real gravity, water and paddles. Bass makes jeans, treble makes socks, and each piece plays when it lands, so the rhythm you get out is the rhythm of the washing falling over.',
+      'Below 61 rpm the clothes tumble and the order is shuffled. Above it they stick to the wall and go past a peg in the same order every turn, which is a loop. Faster still, and the loop blurs into a note. Grab the washing and fling it, lock the door to keep what is in there, or kick the machine. The browser version runs the plugin’s own engine, on built-in sounds or a file of yours.',
+    ],
+    features: [
+      'Twelve programmes, from Cottons to Fault E18',
+      'Water, suds, heat and softener, which muffle, bubble, repitch and soften',
+      'Accidents: shrinking, colour run, static cling and things turned inside out',
+      'Loose change, house keys, a rubber duck or a brick, left in a pocket',
+      'A whole cycle over 4 to 32 bars: fill, wash, rinse, spin and stop',
+      '24 presets, your own presets, a lucky dip and one cat',
+    ],
+    inspiration: 'A washing machine.',
+    tags: ['plugin', 'effects', 'granular', 'physics'],
+    links: {
+      launch: 'https://spin-cycle.allmyfriendsaresynths.com/',
+      download: 'https://github.com/clickysteve/spin-cycle/releases/latest',
+      docs: 'https://github.com/clickysteve/spin-cycle/blob/main/docs/Spin-Cycle-Manual.pdf',
+      source: 'https://github.com/clickysteve/spin-cycle',
+    },
+    linkLabels: { docs: 'Manual' },
+    screenshot: {
+      file: 'spin-cycle',
+      alt: 'Spin Cycle’s plugin window: a front-loading washing machine with stained clothes tumbling in soapy water and a cat asleep on top, beside a washing line, twelve wash programmes and rows of porthole-shaped knobs.',
+      position: 'top',
+      source: 'docs/spin-cycle.png in the Spin Cycle repository.',
+    },
+    order: 15,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',
