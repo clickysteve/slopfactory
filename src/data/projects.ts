@@ -657,9 +657,9 @@ export const projects: Project[] = [
     },
     screenshot: {
       file: 'echolalia',
-      alt: 'ECHOLALIA in bright colours: a waveform with the end of a word selected, seven repetitions stepping down in pitch below it, a list of presets, and the pitch, time, shape and playback controls.',
+      alt: 'ECHOLALIA as a psychedelic cartoon: big red lips stick out a long tongue carrying a row of smaller mouths, each labelled with its note, under a waveform with the end of a word selected; below are pitch, time, shape and playback controls with eyeballs for knobs.',
       position: 'top',
-      source: 'Captured from a local build of the echolalia repository (main at 3a07715).',
+      source: 'Captured from the live site (main at 1e4bbda), Long Tongue look, demo recording.',
     },
     order: 12,
   },
