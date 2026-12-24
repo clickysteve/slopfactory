@@ -777,6 +777,43 @@ export const projects: Project[] = [
     order: 15,
   },
 
+  {
+    id: 'bubble-chamber',
+    name: 'Bubble Chamber',
+    category: 'audio',
+    status: 'experimental',
+    platform: 'AU / VST3 / CLAP plugin (macOS)',
+    summary:
+      'A tank of singing bubbles. Your sound blows them and makes them ring, then they rise, merge, argue and burst.',
+    description: [
+      'Sound goes in. It meets some bubbles. Bubble Chamber turns whatever you play into bubbles in a tank of liquid, and each one rings at a pitch set by its size, as real bubbles do. Big ones are low, small ones are high, and two equal bubbles that merge become one a major third lower.',
+      'Tune the bubbles to a key, or let them copy the notes you play. Blow them by hand, pop them, drag them together or throw them. Fill the tank with anything from lemonade to lava, turn up the heat, and choose who lives in it. The online manual has a toy tank to play with and recordings of every preset.',
+    ],
+    features: [
+      'Up to 72 bubbles, each with its own note and face',
+      'Eight liquids, including syrup, mercury and liquid helium',
+      'Twelve tunings, from major pentatonic to as nature intended',
+      'A pufferfish, a sea urchin or an electric eel',
+      'Cosmic rays, a dripping tap and a stopwatch that holds its breath',
+      '24 presets, and a button for a new hypothesis',
+    ],
+    inspiration: 'Marcel Minnaert’s work on the sound of bubbles (1933), and Donald Glaser’s bubble chamber (1952).',
+    tags: ['plugin', 'effects', 'resonator', 'physics'],
+    links: {
+      download: 'https://github.com/clickysteve/bubble-chamber/releases/tag/v0.1-beta',
+      docs: 'https://bubble-chamber.allmyfriendsaresynths.com/',
+      source: 'https://github.com/clickysteve/bubble-chamber',
+    },
+    linkLabels: { docs: 'Manual' },
+    screenshot: {
+      file: 'bubble-chamber',
+      alt: 'Bubble Chamber’s plugin window: a glass tank of blue water full of smiling bubbles and a pufferfish, fed by a red horn, with a clipboard of observations, two dials and rows of flask-shaped knobs.',
+      position: 'top',
+      source: 'docs/images/window.png in the Bubble Chamber repository.',
+    },
+    order: 16,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',
