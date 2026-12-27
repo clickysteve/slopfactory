@@ -473,17 +473,31 @@ export const projects: Project[] = [
     id: 'grid-theory',
     name: 'Grid Theory',
     category: 'audio',
-    status: 'in-development',
-    platform: 'AU MIDI FX plugin (macOS)',
+    status: 'live',
+    platform: 'AU MIDI FX · AU / VST3 / CLAP plugin',
     summary: 'A step sequencer that sequences step sequencers: nested Songs, Blocks and Acts driving any synth from your DAW.',
     description: [
-      'Grid Theory is a MIDI FX plugin built for deep step sequencing (conditional trigs, parameter locks, probability, ratchets and scene chaining) to drive any synth in any DAW, rather than being a synth itself.',
-      'Three nested sequencer levels share the same grammar: a Song sequences Blocks, a Block sequences Acts, and each Act is a self-contained 16-step pattern with its own scale and voicing. It has Mono, Poly, Drum, Arp and Chord modes.',
+      'Grid Theory is a MIDI plugin built for deep step sequencing (conditional trigs, parameter locks, probability, ratchets and scene chaining) to drive any synth in any DAW, rather than being a synth itself. In Logic it sits in the MIDI FX slot above your synth; elsewhere it runs on a track of its own.',
+      'Three nested sequencer levels share the same grammar: a Song sequences Blocks, a Block sequences Acts, and each Act is a self-contained pattern with its own scale and voicing. A generator writes melodies, acid lines and chord progressions, and whole breaks with The Breakery’s groove engine. There is no installer yet, so for now you build it from source.',
     ],
-    features: ['Song › Block › Act › Grid nesting', 'Mono, Poly, Drum, Arp and Chord modes', 'Probability, p-locks, ratchets and LFOs'],
+    features: [
+      'Song › Block › Act › Grid nesting',
+      'Mono, Poly, Drum and Arp modes',
+      'Probability, p-locks, ratchets, CC lanes and four LFOs per Act',
+      'Polymeter and polyrhythm: every drum lane can have its own length, speed and swing',
+      'Generators for melody, bass, acid, chords and drums',
+      'Plays from a Novation Launchpad or a LinnStrument',
+    ],
     tags: ['plugin', 'sequencer', 'MIDI'],
-    links: {},
-    availabilityNote: 'Not yet public',
+    links: {
+      source: 'https://github.com/clickysteve/grid-theory',
+    },
+    screenshot: {
+      file: 'grid-theory',
+      alt: 'Grid Theory’s plugin window in Drum mode: a dark step grid with a coloured row for each drum, above strips of numbered Song cells and lettered Block cells.',
+      position: 'top',
+      source: 'Drawn from the real plugin window by the repository’s UISnapshot tool, with its demo drum pattern.',
+    },
     order: 6,
   },
   {
@@ -608,10 +622,11 @@ export const projects: Project[] = [
       'A growing library of free Creative Commons music for film-makers, vloggers and independent artists, with previews, tags and a sound map.',
     description: [
       'The AMFAS Music Library is a public database of music by Stephen McLeod, aka allmyfriendsaresynths, shared for independent artists, film-makers, vloggers and other creative folks to use in their projects. Every track is free for non-commercial use under CC BY-NC-SA 4.0, with a credit and a link back.',
-      'Search by name, gear or feel, filter by tags, length or key, preview tracks as high-quality WAV with pre-baked waveforms, and download them. The Sound Map lays the whole library out in two dimensions so that similar-sounding tracks cluster together, and every track has a “sounds like” suggestion and an embeddable player.',
+      'Every track is a sweet on a very long tongue. Press one to hear it, search by name, gear, feel or key, filter by mood or length, or let the mouth spit one out for you. The Sound Map lays the whole library out in two dimensions so that similar-sounding tracks cluster together, and every track has a “sounds like” suggestion and an embeddable player.',
     ],
     features: [
-      'Search, tag filters, duration filter and favourites',
+      'Search, moods, length filter and favourites',
+      'A mouth that spits out one random track, or five in a row',
       'Key, loudness and energy analysis for every track',
       'Sound Map and “sounds like” suggestions from audio similarity',
       'Shareable views, embed widget and lock-screen playback controls',
@@ -623,9 +638,9 @@ export const projects: Project[] = [
     },
     screenshot: {
       file: 'amfas-music-library',
-      alt: 'The AMFAS Music Library track list: dark track cards with genre tags, gear used, play buttons and waveform previews, under search and filter buttons.',
+      alt: 'The AMFAS Music Library: a huge cartoon mouth with red lips on a psychedelic swirl, its pink tongue rolling out into the search box and mood filters, beside a “Spit one out” button.',
       position: 'top',
-      source: 'Captured from the live site, scrolled to the track list.',
+      source: 'Captured from the live site.',
     },
     order: 11,
   },
@@ -812,6 +827,41 @@ export const projects: Project[] = [
       source: 'docs/images/window.png in the Bubble Chamber repository.',
     },
     order: 16,
+  },
+
+  {
+    id: 'octo-punch',
+    name: 'Octo Punch',
+    category: 'audio',
+    status: 'experimental',
+    platform: 'AU / VST3 / CLAP plugin · standalone',
+    summary:
+      'Eight samples. Eight arms. One drummer. A drum machine for your DAW, played by an octopus.',
+    description: [
+      'Octo Punch is a sample-based drum machine played by an animated octopus. Throw your own sounds at it, connect a sequencer, and each arm hits its own drum when its note arrives. Drop eight files on the octopus at once and it reads their names and hands them out, or point it at a folder and press SHUFFLE until you like it.',
+      'It has no sequencer of its own: that is what Grid Theory is for, and the two fit together with nothing to set up. Kits go to and from The Breakery and DOWNBEAT. There is no installer yet, so for now you build it from source.',
+    ],
+    features: [
+      'Up to eight variations per arm, played in turn, at random or by velocity',
+      'Five skins, including under the sea, a boxing ring and a print sheet',
+      'A kit builder, and kits saved as single files with their samples inside',
+      'A mixer with echo, reverb, parallel compression and Loop Saboteur’s output stages',
+      'Playable from a Novation Launchpad',
+      'Factory kits synthesised by the plugin itself',
+    ],
+    tags: ['plugin', 'drums', 'sampler', 'octopus'],
+    links: {
+      docs: 'https://github.com/clickysteve/octopunch/blob/main/docs/MANUAL.md',
+      source: 'https://github.com/clickysteve/octopunch',
+    },
+    linkLabels: { docs: 'Manual' },
+    screenshot: {
+      file: 'octo-punch',
+      alt: 'Octo Punch’s Fight night skin: a scowling orange octopus in a headband and red boxing gloves punches a row of eight coloured drums in a boxing ring, above the snare’s controls.',
+      position: 'top',
+      source: 'docs/images/fight-night.png in the Octo Punch repository.',
+    },
+    order: 17,
   },
 
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
