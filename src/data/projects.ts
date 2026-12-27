@@ -864,6 +864,40 @@ export const projects: Project[] = [
     order: 17,
   },
 
+  {
+    id: 'crate-digger',
+    name: 'Crate Digger',
+    category: 'audio',
+    status: 'live',
+    platform: 'Browser',
+    summary:
+      'Press Dig and a recording comes up from a public archive, with the needle already on the interesting part. Keep it, cut a sample out of it, or dig again.',
+    description: [
+      'Crate Digger goes through real archives for sounds you would never have searched for: a 1904 wax cylinder, a shortwave log, a hydro plant shutting down. It digs in the Internet Archive, Wikimedia Commons, Freesound, NASA and BBC Sound Effects, and puts what it finds on the deck as a record, over a picture from the archive where there is one. Drag along the grooves to cut a slice, trim it, pitch it, and download a WAV.',
+      'Every record carries a stamp saying whether you can reuse it, read from the licence the archive publishes, and unless you loosen the filter it only digs up things marked as fine to reuse. It is a guide, not legal advice. There is no account, and your crates stay in your browser.',
+    ],
+    features: [
+      'Rhythms, single hits and held textures found for you in each recording',
+      'More like this: follow a thread by place, maker, subject or year',
+      'Stem splitting in the browser: drums, bass, vocals and the rest',
+      'Pads for playing your cuts, sixteen to a bank',
+      'WAVs named with BPM and source, with the credit and licence in the file’s tags',
+      'Crates that export as a ZIP with a credits list',
+    ],
+    tags: ['sampling', 'archives', 'field recordings', 'stems'],
+    links: {
+      launch: 'https://digger.allmyfriendsaresynths.com/',
+      source: 'https://github.com/clickysteve/crate-digger',
+    },
+    screenshot: {
+      file: 'crate-digger',
+      alt: 'Crate Digger with an Edison cylinder on the deck: its waveform wound round a black record with a red slice pulled out, over a purple and orange spectrogram, beside a list of passages and a big red Dig button.',
+      position: 'top',
+      source: 'docs/screenshot.png in the Crate Digger repository.',
+    },
+    order: 18,
+  },
+
   // ── Video & Visual Tools ────────────────────────────────────────────────────────────────────
   {
     id: 'bendr',
