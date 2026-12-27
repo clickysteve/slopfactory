@@ -15,7 +15,7 @@ export const categories: Category[] = [
     id: 'audio',
     name: 'Audio & Music Tools',
     navLabel: 'Audio',
-    blurb: 'Original instruments, sample manglers, plugins, librarians and other things for people who own too many synths.',
+    blurb: 'Original instruments, sample manglers, plugins, librarians and other things.',
     order: 2,
   },
   {

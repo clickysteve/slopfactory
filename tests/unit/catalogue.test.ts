@@ -195,7 +195,7 @@ describe('queries', () => {
 
   it('links CLATTER Pocket to its emulator, installer, source and website', () => {
     const p = projects.find((x) => x.id === 'clatter-pocket')!;
-    expect(p.status).toBe('experimental');
+    expect(p.status).toBe('live');
     expect(projectActions(p).map((a) => [a.label, a.url])).toEqual([
       ['Emulator', 'https://clatter-pocket.allmyfriendsaresynths.com/demo/'],
       ['Install', 'https://clatter-pocket.allmyfriendsaresynths.com/installer/'],

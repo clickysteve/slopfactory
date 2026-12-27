@@ -372,13 +372,13 @@ export const projects: Project[] = [
     id: 'clatter-pocket',
     name: 'CLATTER Pocket',
     category: 'audio',
-    status: 'experimental',
+    status: 'live',
     platform: 'M-VAVE FM-1 firmware · browser emulator',
     summary:
       'A seven-voice drum synthesizer and generative sequencer for the M-VAVE FM-1, bringing the Erica Synths LXR sound engine to inexpensive portable hardware.',
     description: [
-      'CLATTER Pocket is experimental, open-source firmware that turns the M-VAVE FM-1 into a seven-voice drum synthesizer and generative sequencer. It runs the Erica Synths LXR-02’s open-source sound engine on the device itself, so it is real drum synthesis rather than sample playback, with hands-on sound shaping, pattern sequencing, rhythm generation and mutation.',
-      'It is the hardware sibling of CLATTER, the browser-based drum synthesizer, and shares its engine and rhythm styles. Try it first in the browser emulator, which runs the same firmware on an emulated FM-1. Earlier builds have run on one FM-1, but no release has been verified on hardware yet, so install it only if you are prepared to recover the device. It is an independent project, not affiliated with Erica Synths or M-VAVE.',
+      'CLATTER Pocket is open-source firmware that turns the M-VAVE FM-1 into a seven-voice drum synthesizer and generative sequencer. It runs the Erica Synths LXR-02’s open-source sound engine on the device itself, so it is real drum synthesis rather than sample playback, with hands-on sound shaping, pattern sequencing, rhythm generation and mutation.',
+      'It is the hardware sibling of CLATTER, the browser-based drum synthesizer, and shares its engine and rhythm styles. Try it in the browser emulator, which runs the same firmware on an emulated FM-1. Firmware 1.0.0 has been tested on a physical FM-1, including switching back to M-VAVE’s official firmware. It is an independent project, not affiliated with Erica Synths or M-VAVE.',
     ],
     features: [
       'Seven drum tracks on the LXR’s six voices, with 16 factory kits and kit generation',

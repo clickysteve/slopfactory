@@ -99,7 +99,7 @@ test('launch buttons go straight to the live apps in a new tab', async ({ page }
 });
 
 test('CLATTER Pocket offers its emulator, installer, source and website', async ({ page }) => {
-  await expect(page.locator('#tool-clatter-pocket .badge')).toHaveText('Experimental');
+  await expect(page.locator('#tool-clatter-pocket .badge')).toHaveCount(0);
   const card = page.locator('#tool-clatter-pocket .card-actions a');
   await expect(card).toHaveText([/Emulator/, /Install/]);
   await page.locator('#tool-clatter-pocket .btn--info').click();
@@ -107,7 +107,8 @@ test('CLATTER Pocket offers its emulator, installer, source and website', async 
   await expect(dialog.locator('.info-actions a')).toHaveText([/Emulator/, /Install/, /Source/, /Website/]);
   for (const a of await dialog.locator('.info-actions a').all()) {
     await a.scrollIntoViewIfNeeded();
-    await expect(a).toBeInViewport({ ratio: 1 });
+    // Under 1px of a 34px button: scrolling stops on whole pixels, so a fraction can be left over.
+    await expect(a).toBeInViewport({ ratio: 0.98 });
   }
 });
 
